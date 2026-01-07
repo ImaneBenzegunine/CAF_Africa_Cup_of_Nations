@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- Image d'en-tête (Drapeau + Trophée) -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/header_can" /> <!-- C'est ici qu'on appelle votre image -->
+
+    <!-- Formulaire dans une Carte -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:layout_marginTop="-30dp"
+        app:cardCornerRadius="15dp"
+        app:cardElevation="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <Spinner  android:id="@+id/spinnerTeam1" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Équipe Domicile"
+                android:drawableLeft="@android:drawable/ic_menu_myplaces" android:layout_marginBottom="8dp"/>
+
+            <Spinner  android:id="@+id/spinnerTeam2" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Équipe Extérieur"
+                android:drawableLeft="@android:drawable/ic_menu_myplaces" android:layout_marginBottom="8dp"/>
+
+            <EditText   android:id="@+id/editDate" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Date du Match"
+                android:drawableLeft="@android:drawable/ic_menu_today" android:layout_marginBottom="8dp"/>
+
+            <Spinner  android:id="@+id/spinnerStadium" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:hint="Stade / Ville"
+                android:drawableLeft="@android:drawable/ic_menu_mapmode" android:layout_marginBottom="15dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="3">
+
+                <!-- Bouton AJOUTER (ROUGE) -->
+                <Button android:id="@+id/btnAdd"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="AJOUTER"
+                    android:backgroundTint="#C1272D"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginRight="4dp"/>
+
+                <!-- Bouton MODIFIER (VERT) -->
+                <Button android:id="@+id/btnUpdate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="MODIFIER"
+                    android:backgroundTint="#006233"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginLeft="2dp"
+                    android:layout_marginRight="2dp"/>
+
+                <!-- Bouton SUPPRIMER (NOIR ou GRIS FONCÉ pour le contraste) -->
+                <Button android:id="@+id/btnDelete"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="SUPPRIMER"
+                    android:backgroundTint="#000000"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginLeft="4dp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Reste du code (TextView et ListView) inchangé... -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LISTE DES MATCHS ENREGISTRÉS"
+        android:textStyle="bold"
+        android:layout_marginLeft="16dp"
+        android:textColor="#C1272D"
+        android:layout_marginTop="10dp"/>
+
+    <ListView
+        android:id="@+id/listViewMatches"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="12dp"
+        android:divider="@null"
+        android:dividerHeight="0dp"/>
+
+</LinearLayout>
