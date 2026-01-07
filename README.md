@@ -1,7 +1,8 @@
 # 🏆 CAN 2025 - Match Manager (Morocco Edition)
 
 An Android application developed in **Java** to manage football matches for the **Africa Cup of Nations (CAF) Morocco 2025**. This app allows users to create, view, update, and delete match schedules using a local SQLite database.
-![Screenshot 2026-01-07 170925.png](../../Desktop/Screenshot%202026-01-07%20170925.png)
+<img width="181" height="416" alt="Screenshot 2026-01-07 170925" src="https://github.com/user-attachments/assets/f4c10292-7ee6-4dcc-b0c1-34f6f4e4ccca" />
+
 ## 📱 Features
 
 - **Full CRUD Operations**: Create, Read, Update, and Delete matches.
